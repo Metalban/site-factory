@@ -1,0 +1,18 @@
+{
+  "name": "site-factory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Site Factory - Sites vitrines clé en main pour PME suisses romandes",
+  "scripts": {
+    "dev": "pnpm --filter @site-factory/preview dev",
+    "build": "pnpm --filter @site-factory/preview build",
+    "prospect": "pnpm --filter @site-factory/prospector start",
+    "generate": "pnpm --filter @site-factory/generator start",
+    "test": "echo 'No tests configured yet'",
+    "lint": "echo 'No linting configured yet'"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

@@ -1,0 +1,49 @@
+---
+interface Props {
+  currentProposal: number;
+  companyName: string;
+  proposals: Array<{ label: string; template: string }>;
+}
+
+const { currentProposal, companyName, proposals } = Astro.props;
+---
+
+<div id="proposal-switcher" class="fixed top-0 inset-x-0 z-[100] bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 h-12 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="text-xs font-bold uppercase tracking-wider opacity-75">Site Factory</span>
+      <span class="text-xs opacity-50">|</span>
+      <span class="text-sm font-medium">{companyName}</span>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <label for="proposal-select" class="text-xs font-medium opacity-75">Proposition :</label>
+      <select
+        id="proposal-select"
+        class="bg-white/20 border border-white/30 rounded-lg px-3 py-1 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-white/50 cursor-pointer"
+      >
+        {proposals.map((p, i) => (
+          <option
+            value={i + 1}
+            selected={i + 1 === currentProposal}
+            class="text-gray-900"
+          >
+            {i + 1}. {p.label} ({p.template})
+          </option>
+        ))}
+      </select>
+    </div>
+  </div>
+</div>
+
+<div class="h-12"></div>
+
+<script define:vars={{ currentProposal }}>
+  document.getElementById('proposal-select')?.addEventListener('change', (e) => {
+    const select = /** @type {HTMLSelectElement} */ (e.target);
+    const value = select.value;
+    if (['1', '2', '3'].includes(value)) {
+      window.location.href = `/proposal-${value}`;
+    }
+  });
+</script>

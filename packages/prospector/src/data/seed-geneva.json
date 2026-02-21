@@ -1,0 +1,174 @@
+[
+  {
+    "companyName": "Restaurant Chez Marc",
+    "sector": "restaurant",
+    "city": "Genève",
+    "address": "Rue de Carouge 42, 1205 Genève",
+    "phone": "+41 22 320 14 55",
+    "email": "contact@restaurant-chez-marc.ch",
+    "currentWebsite": "http://restaurant-chez-marc.ch"
+  },
+  {
+    "companyName": "Boulangerie Dupont & Fils",
+    "sector": "boulangerie",
+    "city": "Genève",
+    "address": "Rue du Rhône 18, 1204 Genève",
+    "phone": "+41 22 311 72 30",
+    "email": "info@boulangerie-dupont.ch"
+  },
+  {
+    "companyName": "Cabinet Dentaire Dr. Favre",
+    "sector": "dentiste",
+    "city": "Genève",
+    "address": "Rue de la Confédération 8, 1204 Genève",
+    "phone": "+41 22 310 45 90",
+    "email": "cabinet@drfavre-dentiste.ch",
+    "currentWebsite": "http://www.drfavre-dentiste.ch"
+  },
+  {
+    "companyName": "Atelier Bois Genevois",
+    "sector": "menuiserie",
+    "city": "Genève",
+    "address": "Route de Chancy 115, 1213 Onex",
+    "phone": "+41 22 792 33 18",
+    "email": "info@atelier-bois-genevois.ch"
+  },
+  {
+    "companyName": "Moreau & Associés Avocats",
+    "sector": "avocat",
+    "city": "Genève",
+    "address": "Rue du Conseil-Général 12, 1205 Genève",
+    "phone": "+41 22 347 88 20",
+    "email": "secretariat@moreau-avocats.ch",
+    "currentWebsite": "http://moreau-avocats.ch"
+  },
+  {
+    "companyName": "Garage Léman Auto",
+    "sector": "garage",
+    "city": "Genève",
+    "address": "Route des Acacias 49, 1227 Carouge",
+    "phone": "+41 22 342 60 10",
+    "email": "info@leman-auto.ch",
+    "currentWebsite": "http://www.leman-auto.ch"
+  },
+  {
+    "companyName": "Salon Élégance Coiffure",
+    "sector": "coiffeur",
+    "city": "Genève",
+    "address": "Rue de Lausanne 74, 1202 Genève",
+    "phone": "+41 22 731 55 42",
+    "email": "rdv@elegance-coiffure.ch"
+  },
+  {
+    "companyName": "Pizzeria La Stella",
+    "sector": "restaurant",
+    "city": "Genève",
+    "address": "Boulevard Carl-Vogt 30, 1205 Genève",
+    "phone": "+41 22 321 09 77",
+    "email": "info@lastella-geneve.ch",
+    "currentWebsite": "http://lastella-geneve.ch"
+  },
+  {
+    "companyName": "Fiduciaire Genève Conseil SA",
+    "sector": "fiduciaire",
+    "city": "Genève",
+    "address": "Rue du Stand 60, 1204 Genève",
+    "phone": "+41 22 310 12 80",
+    "email": "contact@geneve-conseil.ch",
+    "currentWebsite": "http://www.geneve-conseil.ch"
+  },
+  {
+    "companyName": "Architecture Bertrand Sarl",
+    "sector": "architecte",
+    "city": "Genève",
+    "address": "Rue de Montbrillant 36, 1201 Genève",
+    "phone": "+41 22 733 94 15",
+    "email": "projets@bertrand-archi.ch",
+    "currentWebsite": "http://bertrand-archi.ch"
+  },
+  {
+    "companyName": "Plomberie Rapide Genève",
+    "sector": "plombier",
+    "city": "Genève",
+    "address": "Rue de Lyon 22, 1201 Genève",
+    "phone": "+41 22 738 41 63",
+    "email": "urgence@plomberie-rapide-ge.ch"
+  },
+  {
+    "companyName": "Institut de Beauté Riviera",
+    "sector": "esthetique",
+    "city": "Genève",
+    "address": "Quai du Mont-Blanc 15, 1201 Genève",
+    "phone": "+41 22 732 28 50",
+    "email": "soins@beaute-riviera.ch",
+    "currentWebsite": "http://beaute-riviera.ch"
+  },
+  {
+    "companyName": "Boucherie Artisanale Perret",
+    "sector": "boucherie",
+    "city": "Genève",
+    "address": "Rue de Carouge 96, 1205 Genève",
+    "phone": "+41 22 329 17 44",
+    "email": "commandes@boucherie-perret.ch"
+  },
+  {
+    "companyName": "Pharmacie du Molard",
+    "sector": "pharmacie",
+    "city": "Genève",
+    "address": "Place du Molard 3, 1204 Genève",
+    "phone": "+41 22 311 83 70",
+    "email": "info@pharmacie-molard.ch",
+    "currentWebsite": "http://www.pharmacie-molard.ch"
+  },
+  {
+    "companyName": "Fleuriste Au Bouquet Doré",
+    "sector": "fleuriste",
+    "city": "Genève",
+    "address": "Rue du Marché 20, 1204 Genève",
+    "phone": "+41 22 310 63 25",
+    "email": "fleurs@bouquet-dore.ch"
+  },
+  {
+    "companyName": "Cabinet Physiothérapie Plainpalais",
+    "sector": "physiotherapie",
+    "city": "Genève",
+    "address": "Rue de l'Ecole-de-Médecine 5, 1205 Genève",
+    "phone": "+41 22 320 77 38",
+    "email": "rdv@physio-plainpalais.ch",
+    "currentWebsite": "http://physio-plainpalais.ch"
+  },
+  {
+    "companyName": "Serrurerie Clés Express",
+    "sector": "serrurier",
+    "city": "Genève",
+    "address": "Rue des Pâquis 35, 1201 Genève",
+    "phone": "+41 22 731 42 09",
+    "email": "contact@cles-express-geneve.ch"
+  },
+  {
+    "companyName": "Traiteur Les Saveurs du Lac",
+    "sector": "traiteur",
+    "city": "Genève",
+    "address": "Rue de Rive 14, 1204 Genève",
+    "phone": "+41 22 312 56 81",
+    "email": "events@saveurs-du-lac.ch",
+    "currentWebsite": "http://saveurs-du-lac.ch"
+  },
+  {
+    "companyName": "Nettoyage Pro Genève Sàrl",
+    "sector": "nettoyage",
+    "city": "Genève",
+    "address": "Chemin Frank-Thomas 10, 1208 Genève",
+    "phone": "+41 22 789 30 55",
+    "email": "devis@nettoyage-pro-ge.ch"
+  },
+  {
+    "companyName": "Optique Vision Plus",
+    "sector": "opticien",
+    "city": "Genève",
+    "address": "Rue du Mont-Blanc 7, 1201 Genève",
+    "phone": "+41 22 732 19 04",
+    "email": "lunettes@vision-plus-ge.ch",
+    "currentWebsite": "http://www.vision-plus-ge.ch"
+  }
+]

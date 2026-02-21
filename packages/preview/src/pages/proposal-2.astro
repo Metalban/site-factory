@@ -1,0 +1,312 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProposalSwitcher from '../components/ProposalSwitcher.astro';
+
+const companyName = "Cabinet Dentaire Dr. Favre";
+const tagline = "Des soins dentaires d'excellence au coeur de Geneve";
+const primaryColor = "#1E3A5F";
+const secondaryColor = "#D4A843";
+const description = "Situe au coeur de Geneve, Cabinet Dentaire Dr. Favre vous accueille dans un cadre moderne et chaleureux. Notre equipe de professionnels qualifies met tout en oeuvre pour vous offrir des soins dentaires de la plus haute qualite, alliant technologies de pointe et approche humaine.";
+
+const services = [
+  { title: "Soins dentaires generaux", description: "Controles, detartrages, traitements des caries et soins conservateurs pour maintenir votre sante bucco-dentaire." },
+  { title: "Implantologie", description: "Remplacement de dents manquantes par des implants de derniere generation pour un resultat naturel et durable." },
+  { title: "Orthodontie", description: "Alignement dentaire pour enfants et adultes, incluant les gouttieres transparentes Invisalign." },
+  { title: "Blanchiment dentaire", description: "Retrouvez un sourire eclatant grace a nos techniques de blanchiment professionnelles et securisees." }
+];
+
+const contact = { address: "Rue de la Confederation 8, 1204 Geneve", phone: "+41 22 310 45 90", email: "cabinet@drfavre-dentiste.ch" };
+
+const proposals = [
+  { label: "Moderne", template: "modern" },
+  { label: "Corporate", template: "corporate" },
+  { label: "Creatif", template: "creative" }
+];
+---
+
+<BaseLayout title={`${companyName} - Corporate`} description={description}>
+  <ProposalSwitcher currentProposal={2} companyName={companyName} proposals={proposals} />
+
+  <!-- Navigation -->
+  <nav class="sticky top-12 z-50 shadow-md" style={`background-color: ${primaryColor}`}>
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-none border-2 flex items-center justify-center font-bold text-lg" style={`border-color: ${secondaryColor}; color: ${secondaryColor}`}>DF</div>
+        <div>
+          <div class="text-white font-bold text-lg leading-tight">Dr. Favre</div>
+          <div class="text-xs tracking-widest uppercase" style={`color: ${secondaryColor}`}>Dentiste</div>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-10">
+        <a href="#services" class="text-sm font-medium text-white/80 hover:text-white transition-colors uppercase tracking-wider">Services</a>
+        <a href="#about" class="text-sm font-medium text-white/80 hover:text-white transition-colors uppercase tracking-wider">A propos</a>
+        <a href="#contact" class="text-sm font-medium text-white/80 hover:text-white transition-colors uppercase tracking-wider">Contact</a>
+        <a href="#contact" class="text-sm font-bold uppercase tracking-wider px-6 py-2.5 border-2 hover:bg-white/10 transition-all" style={`border-color: ${secondaryColor}; color: ${secondaryColor}`}>
+          Rendez-vous
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative text-white" style={`background-color: ${primaryColor}`}>
+    <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;0.15&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+    <div class="max-w-7xl mx-auto px-6 py-24 md:py-32 relative">
+      <div class="max-w-3xl">
+        <div class="flex items-center gap-3 mb-8">
+          <div class="w-16 h-0.5" style={`background-color: ${secondaryColor}`}></div>
+          <span class="text-sm uppercase tracking-[0.25em] font-medium" style={`color: ${secondaryColor}`}>Cabinet dentaire depuis 2008</span>
+        </div>
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+          {tagline}
+        </h1>
+        <p class="text-lg text-white/70 max-w-2xl leading-relaxed mb-10">
+          {description}
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 font-bold uppercase tracking-wider text-sm transition-all hover:brightness-110" style={`background-color: ${secondaryColor}; color: ${primaryColor}`}>
+            Prendre rendez-vous
+          </a>
+          <a href="#services" class="inline-flex items-center justify-center px-8 py-4 font-bold uppercase tracking-wider text-sm border-2 border-white/30 text-white hover:bg-white/10 transition-all">
+            Decouvrir nos services
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Bottom gold accent bar -->
+    <div class="h-1" style={`background-color: ${secondaryColor}`}></div>
+  </section>
+
+  <!-- Trust Indicators -->
+  <section class="bg-gray-50 border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="text-3xl font-bold mb-1" style={`color: ${primaryColor}`}>15+</div>
+          <div class="text-xs uppercase tracking-widest text-gray-500 font-medium">Annees d'experience</div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold mb-1" style={`color: ${primaryColor}`}>5000+</div>
+          <div class="text-xs uppercase tracking-widest text-gray-500 font-medium">Patients soignes</div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold mb-1" style={`color: ${primaryColor}`}>100%</div>
+          <div class="text-xs uppercase tracking-widest text-gray-500 font-medium">Equipement certifie</div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold mb-1" style={`color: ${primaryColor}`}>4.9/5</div>
+          <div class="text-xs uppercase tracking-widest text-gray-500 font-medium">Satisfaction patients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="w-12 h-0.5" style={`background-color: ${secondaryColor}`}></div>
+          <span class="text-xs uppercase tracking-[0.25em] font-bold" style={`color: ${secondaryColor}`}>Nos expertises</span>
+          <div class="w-12 h-0.5" style={`background-color: ${secondaryColor}`}></div>
+        </div>
+        <h2 class="text-3xl md:text-4xl font-bold" style={`color: ${primaryColor}`}>Des services complets pour toute la famille</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0">
+        {services.map((service, i) => (
+          <div class={`p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 group ${i === 0 ? 'lg:border-l' : ''}`}>
+            <div class="w-14 h-14 flex items-center justify-center border-2 mb-6 font-bold text-lg transition-colors group-hover:text-white" style={`border-color: ${secondaryColor}; color: ${primaryColor}; --hover-bg: ${secondaryColor}`}>
+              <span>0{i + 1}</span>
+            </div>
+            <h3 class="text-lg font-bold mb-3" style={`color: ${primaryColor}`}>{service.title}</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">{service.description}</p>
+            <div class="mt-6 w-8 h-0.5 transition-all group-hover:w-16" style={`background-color: ${secondaryColor}`}></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24" style={`background-color: ${primaryColor}`}>
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-0.5" style={`background-color: ${secondaryColor}`}></div>
+            <span class="text-xs uppercase tracking-[0.25em] font-bold" style={`color: ${secondaryColor}`}>Notre cabinet</span>
+          </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">L'excellence au service de votre sante dentaire</h2>
+          <p class="text-white/70 leading-relaxed mb-8">{description}</p>
+          <div class="space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-none flex items-center justify-center" style={`background-color: ${secondaryColor}`}>
+                <svg class="w-3 h-3" style={`color: ${primaryColor}`} fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
+              </div>
+              <span class="text-white/90 text-sm">Technologies de pointe et equipements certifies</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-none flex items-center justify-center" style={`background-color: ${secondaryColor}`}>
+                <svg class="w-3 h-3" style={`color: ${primaryColor}`} fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
+              </div>
+              <span class="text-white/90 text-sm">Equipe multidisciplinaire experimentee</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-none flex items-center justify-center" style={`background-color: ${secondaryColor}`}>
+                <svg class="w-3 h-3" style={`color: ${primaryColor}`} fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
+              </div>
+              <span class="text-white/90 text-sm">Prise en charge personnalisee de chaque patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-6">
+          <div class="border border-white/20 p-8 text-center">
+            <div class="text-4xl font-bold mb-2" style={`color: ${secondaryColor}`}>15+</div>
+            <div class="text-xs uppercase tracking-widest text-white/60 font-medium">Ans d'experience</div>
+          </div>
+          <div class="border border-white/20 p-8 text-center">
+            <div class="text-4xl font-bold mb-2" style={`color: ${secondaryColor}`}>5000+</div>
+            <div class="text-xs uppercase tracking-widest text-white/60 font-medium">Patients</div>
+          </div>
+          <div class="border border-white/20 p-8 text-center">
+            <div class="text-4xl font-bold mb-2" style={`color: ${secondaryColor}`}>12</div>
+            <div class="text-xs uppercase tracking-widest text-white/60 font-medium">Specialistes</div>
+          </div>
+          <div class="border border-white/20 p-8 text-center">
+            <div class="text-4xl font-bold mb-2" style={`color: ${secondaryColor}`}>24h</div>
+            <div class="text-xs uppercase tracking-widest text-white/60 font-medium">Urgences</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="w-12 h-0.5" style={`background-color: ${secondaryColor}`}></div>
+          <span class="text-xs uppercase tracking-[0.25em] font-bold" style={`color: ${secondaryColor}`}>Contact</span>
+          <div class="w-12 h-0.5" style={`background-color: ${secondaryColor}`}></div>
+        </div>
+        <h2 class="text-3xl md:text-4xl font-bold" style={`color: ${primaryColor}`}>Prenez rendez-vous</h2>
+      </div>
+      <div class="grid md:grid-cols-5 gap-10">
+        <!-- Contact Info -->
+        <div class="md:col-span-2 space-y-6">
+          <div class="border border-gray-200 bg-white p-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 flex items-center justify-center flex-shrink-0" style={`background-color: ${primaryColor}`}>
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm uppercase tracking-wider" style={`color: ${primaryColor}`}>Adresse</h4>
+                <p class="text-gray-500 text-sm mt-1">{contact.address}</p>
+              </div>
+            </div>
+          </div>
+          <div class="border border-gray-200 bg-white p-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 flex items-center justify-center flex-shrink-0" style={`background-color: ${primaryColor}`}>
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm uppercase tracking-wider" style={`color: ${primaryColor}`}>Telephone</h4>
+                <p class="text-gray-500 text-sm mt-1">{contact.phone}</p>
+              </div>
+            </div>
+          </div>
+          <div class="border border-gray-200 bg-white p-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 flex items-center justify-center flex-shrink-0" style={`background-color: ${primaryColor}`}>
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm uppercase tracking-wider" style={`color: ${primaryColor}`}>Email</h4>
+                <p class="text-gray-500 text-sm mt-1">{contact.email}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Form -->
+        <div class="md:col-span-3">
+          <form class="bg-white border border-gray-200 p-10 space-y-6">
+            <div class="grid grid-cols-2 gap-6">
+              <div>
+                <label class="block text-xs uppercase tracking-widest font-bold mb-2" style={`color: ${primaryColor}`}>Prenom</label>
+                <input type="text" class="w-full px-4 py-3 border border-gray-300 focus:outline-none transition-all text-sm" style={`--tw-ring-color: ${primaryColor}`} />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-widest font-bold mb-2" style={`color: ${primaryColor}`}>Nom</label>
+                <input type="text" class="w-full px-4 py-3 border border-gray-300 focus:outline-none transition-all text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-widest font-bold mb-2" style={`color: ${primaryColor}`}>Email</label>
+              <input type="email" class="w-full px-4 py-3 border border-gray-300 focus:outline-none transition-all text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-widest font-bold mb-2" style={`color: ${primaryColor}`}>Telephone</label>
+              <input type="tel" class="w-full px-4 py-3 border border-gray-300 focus:outline-none transition-all text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-widest font-bold mb-2" style={`color: ${primaryColor}`}>Message</label>
+              <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 focus:outline-none transition-all text-sm resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full py-4 text-white font-bold uppercase tracking-widest text-sm transition-all hover:brightness-110" style={`background-color: ${primaryColor}`}>
+              Envoyer la demande
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style={`background-color: ${primaryColor}`}>
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid md:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 border-2 flex items-center justify-center font-bold text-lg" style={`border-color: ${secondaryColor}; color: ${secondaryColor}`}>DF</div>
+            <div class="text-white font-bold text-lg">Dr. Favre</div>
+          </div>
+          <p class="text-white/50 text-sm leading-relaxed">Votre partenaire de confiance pour des soins dentaires d'excellence depuis 2008.</p>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase tracking-widest text-xs mb-4" style={`color: ${secondaryColor}`}>Services</h4>
+          <ul class="space-y-2 text-sm text-white/60">
+            <li>Soins generaux</li>
+            <li>Implantologie</li>
+            <li>Orthodontie</li>
+            <li>Blanchiment</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase tracking-widest text-xs mb-4" style={`color: ${secondaryColor}`}>Horaires</h4>
+          <ul class="space-y-2 text-sm text-white/60">
+            <li>Lun - Ven : 8h00 - 18h00</li>
+            <li>Samedi : 9h00 - 13h00</li>
+            <li>Dimanche : Ferme</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase tracking-widest text-xs mb-4" style={`color: ${secondaryColor}`}>Contact</h4>
+          <ul class="space-y-2 text-sm text-white/60">
+            <li>{contact.address}</li>
+            <li>{contact.phone}</li>
+            <li>{contact.email}</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="text-sm text-white/40">&copy; 2026 {companyName}. Tous droits reserves.</div>
+        <div class="flex gap-6 text-sm text-white/40">
+          <a href="#" class="hover:text-white/80 transition-colors">Mentions legales</a>
+          <a href="#" class="hover:text-white/80 transition-colors">Politique de confidentialite</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</BaseLayout>
